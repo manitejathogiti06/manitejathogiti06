@@ -20,13 +20,15 @@ B.Tech Final-Year Student passionate about building scalable software applicatio
 Programming Languages
 
 - Java
+- c Language
+- Python
 - SQL
 
 Core Concepts
 
 - Object-Oriented Programming (OOP)
 - Data Structures and Algorithms
-- - Exception Handling
+- Exception Handling
 - Collections Framework
 
 Web Technologies
