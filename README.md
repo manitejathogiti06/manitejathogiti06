@@ -20,7 +20,7 @@ B.Tech Final-Year Student passionate about building scalable software applicatio
 Programming Languages
 
 - Java
-- c Language
+- c 
 - Python
 - SQL
 
