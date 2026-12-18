@@ -43,14 +43,16 @@ Tools
 - GitHub
 - VS Code
 - IntelliJ IDEA
+## 🚀 Featured Project
 
-🚀 Featured Project
+### Surface Defect Detection System
 
-Multi-Scale Deep Learning-Based Reliable Surface Defect Detection and Inspection for Enhancing Industrial Manufacturing Quality Control
+*Status:* In Progress
 
 - Developing an intelligent surface defect detection system.
-- Focused on identifying product surface defects.
-- Applying deep learning techniques to improve manufacturing quality inspection.
+- Identifying defects in industrial product surfaces.
+- Applying deep learning for automated quality inspection.
+- Improving manufacturing quality control.
 
 📚 Currently Learning
 
