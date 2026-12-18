@@ -1,3 +1,4 @@
+![GitHub Profile Banner](./banner.png)
 Hi, I'm Maniteja 👋
 
 Java Developer | Software Engineer | Aspiring Backend Developer
