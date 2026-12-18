@@ -64,6 +64,16 @@ Multi-Scale Deep Learning-Based Reliable Surface Defect Detection and Inspection
 - LinkedIn: https://www.linkedin.com/in/thogiti-maniteja-
 - GitHub: https://github.com/manitejathogiti06
 
----
 
 ⭐ Always learning, building, and improving through technology.
+
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=manitejathogiti06&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=manitejathogiti06&layout=compact&theme=tokyonight)
+
+## 🏆 LeetCode Profile
+
+[![LeetCode Stats](https://leetcard.jacoblin.cool/maniteja_mani?theme=dark&font=Baloo&ext=heatmap)](https://leetcode.com/u/maniteja_mani/)
